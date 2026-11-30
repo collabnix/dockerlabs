@@ -3,11 +3,11 @@ kind: Service
 metadata:
   name: web-svc
   labels:
-	app: web
+    app: web
 spec:
   ports:
   - port: 80
-	name: web
+    name: web
   clusterIP: None
   selector:
-	app: web
+    app: web
